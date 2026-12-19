@@ -22,12 +22,6 @@
         "merchandising",
         "ratings"
     ],
-    "repositories": [
-        {
-            "type": "composer",
-            "url": "https://repo.magento.com/"
-        }
-    ],
     "require" : {
         "magento/framework" : ">=102.0.0",
         "magento/magento-composer-installer" : "*",
